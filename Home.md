@@ -1,3 +1,3 @@
-Its Official page of FCEditor and FCEditor.net program.
+Its official page of FCEditor and FCEditor.net program.
 
-yopu can download programs and other ..
+you can download programs and other ..
